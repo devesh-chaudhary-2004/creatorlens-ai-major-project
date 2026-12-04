@@ -32,7 +32,7 @@ const analysisSchema = new mongoose.Schema(
       duration: String,
       views: Number,
       likes: Number,
-      
+      commentCount: Number,
     },
 
     totalFetched: {
