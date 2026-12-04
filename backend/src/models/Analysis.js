@@ -3,7 +3,7 @@ import mongoose from "mongoose";
 
 const analysisSchema = new mongoose.Schema(
   {
-    youtubeUl: {
+    youtubeUrl: {
       type: String,
       required: true,
       trim: true,
