@@ -21,7 +21,7 @@ const analysisSchema = new mongoose.Schema(
     },
 
     channelName: {
-      type: String,
+      type: IndexedString,
       default: "Unknown channel",
     },
 
